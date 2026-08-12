@@ -1,6 +1,6 @@
 # Submission
 
-**Name:** Candidate
+**Name:** Gaurav Kumar Singh
 **Time spent:** ~60 minutes
 
 ## 1. Which defect would have caused the most damage in production, and what
