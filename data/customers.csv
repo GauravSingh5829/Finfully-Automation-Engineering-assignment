@@ -1,0 +1,16 @@
+customer_code,customer_name,city,state,is_active
+REG/APR/25-26/00467,Arup Sinha APR - 954,Kolkata,West Bengal,true
+REG/APR/25-26/00810,IRISS ASIA PACIFIC PRIVATE LIMITED,Chennai,Tamil Nadu,true
+REG/APR/25-26/00831,MADHUKESHWARA BHAVI,Hubli,Karnataka,true
+REG/APR/26-27/00002,Rohit Singh APR - 1166,Delhi,Delhi,true
+REG/APR/26-27/00003,Saketh Kumar,Hyderabad,Telangana,true
+REG/APR/26-27/00005,VSM INFRASTRUCTURE,Bengaluru,Karnataka,true
+REG/MAY/25-26/01204,Deepa Traders,Coimbatore,Tamil Nadu,true
+REG/MAY/25-26/01399,SHREE BALAJI ENTERPRISES,Pune,Maharashtra,true
+REG/JUN/25-26/02011,Nikhil Jain JUN - 233,Indore,Madhya Pradesh,true
+REG/JUN/25-26/02456,GREENFIELD INTERIORS LLP,Ahmedabad,Gujarat,false
+REG/JUL/25-26/03120,K. Ramanathan,Madurai,Tamil Nadu,true
+REG/JUL/25-26/03488,AXIS MODULARS PVT LTD,Noida,Uttar Pradesh,true
+REG/AUG/25-26/04001,Priya Menon AUG - 77,Kochi,Kerala,true
+REG/AUG/25-26/04173,SUNRISE FURNISHINGS,Jaipur,Rajasthan,true
+UNKNOWN,UNKNOWN,,,true

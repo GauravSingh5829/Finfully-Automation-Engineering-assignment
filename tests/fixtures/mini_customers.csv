@@ -1,0 +1,4 @@
+customer_code,customer_name,city,state,is_active
+CUST/APR/25-26/00001,Demo Buyer One,Pune,Maharashtra,true
+CUST/APR/25-26/00002,DEMO BUYER TWO PVT LTD,Chennai,Tamil Nadu,true
+UNKNOWN,UNKNOWN,,,true
